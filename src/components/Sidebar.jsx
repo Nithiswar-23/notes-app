@@ -1,7 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
 import { useNotes } from "../context/NotesContext";
-import { tagColorClass } from "../utils/helpers";
 
 const NAV_ITEMS = [
   { to: "/", icon: "📝", label: "All Notes", key: "notes" },
